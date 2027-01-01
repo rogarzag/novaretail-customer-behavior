@@ -1,21 +1,17 @@
 # NovaRetail+ Customer Behavior and Revenue Drivers
 
-**Author:** [Rodrigo Garza García](https://www.linkedin.com/in/rodrigogarzamx/)  
-**Professional focus:** Public & International Affairs · Business Analysis · Data Analytics  
-**Portfolio page:** [Professional Website — Projects](https://rogarzag.github.io/#projects)  
-**GitHub repository:** [novaretail-customer-behavior](https://github.com/rogarzag/novaretail-customer-behavior)  
+Purchase frequency had the strongest association with annual revenue. I compared customer segments to show how Premium customers generated more revenue per person.
+
+[Professional portfolio](https://rogarzag.github.io/#projects) · [GitHub portfolio](https://github.com/rogarzag) · [Rodrigo Garza García](https://www.linkedin.com/in/rodrigogarzamx/)
+
+<details>
+<summary>Project context and scope</summary>
+
 **Project focus:** Data Analytics · Exploratory Data Analysis · Customer Behavior · Correlation Analysis  
 **Project context:** Data Analytics portfolio project  
-**Data / project coverage:** 15,000 customer records; 12 variables; 2024 dataset  
-**Professional links:** [GitHub profile](https://github.com/rogarzag) · [LinkedIn](https://www.linkedin.com/in/rodrigogarzamx/) · [Professional Website](https://rogarzag.github.io/)
+**Data / project coverage:** 15,000 customer records; 12 variables; 2024 dataset
 
-## Project Overview
-
-
-
-This project explores which customer behavior factors are most strongly associated with the annual revenue generated for **NovaRetail+**, an e-commerce platform in Latin America.
-
-The analysis focuses on exploratory relationships rather than causal claims and applies different correlation methods according to variable type.
+</details>
 
 ## Business Question
 
