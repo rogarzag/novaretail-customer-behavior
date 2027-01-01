@@ -1,6 +1,6 @@
 # NovaRetail+ Customer Behavior and Revenue Drivers
 
-Purchase frequency had the strongest association with annual revenue. I compared customer segments to show how Premium customers generated more revenue per person.
+Monthly purchases and annual revenue had a **correlation of 0.967**. I would compare Premium and non-Premium customers before testing a repeat-purchase offer. The observed relationship alone cannot predict the effect of that offer.
 
 [Professional portfolio](https://rogarzag.github.io/#projects) · [GitHub portfolio](https://github.com/rogarzag) · [Rodrigo Garza García](https://www.linkedin.com/in/rodrigogarzamx/)
 
@@ -96,6 +96,18 @@ This suggests that monthly activity is moderately associated with targeted adver
 - Incorporate ticket size, costs, margins, discounts, and returns.
 - Formally evaluate outliers and test the robustness of the correlation results.
 
+## Reproducibility
+
+The dataset used in the analysis is included in the `data/` directory. Dependencies are listed in `requirements.txt`, and the notebook can be executed from top to bottom in Jupyter Notebook.
+
+## Tools
+
+Python, pandas, NumPy, Seaborn, Matplotlib, SciPy, Jupyter Notebook.
+
+## Conclusion
+
+Purchase frequency showed the strongest association with annual customer revenue in the dataset, while Premium customers generated higher average revenue per customer despite representing a smaller share of customers. These are associations, not causal effects. Without costs, margins, discounts, and returns, revenue should not be interpreted as profitability; further segment-level analysis would help test whether the patterns hold across customer groups.
+
 ## Repository Structure
 
 ```text
@@ -108,15 +120,3 @@ novaretail-customer-behavior/
     ├── README.md
     └── novaretail_comportamiento_clientes_2024.csv
 ```
-
-## Reproducibility
-
-The dataset used in the analysis is included in the `data/` directory. Dependencies are listed in `requirements.txt`, and the notebook can be executed from top to bottom in Jupyter Notebook.
-
-## Tools
-
-Python, pandas, NumPy, Seaborn, Matplotlib, SciPy, Jupyter Notebook.
-
-## Conclusion
-
-Purchase frequency showed the strongest association with annual customer revenue in the dataset, while Premium customers generated higher average revenue per customer despite representing a smaller share of customers. These are associations, not causal effects. Without costs, margins, discounts, and returns, revenue should not be interpreted as profitability; further segment-level analysis would help test whether the patterns hold across customer groups.
